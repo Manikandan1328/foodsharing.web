@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | FoodShare</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-seedling"></i>
+        <span>FoodShare</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container">
+      <div class="page-header-content" data-animate="fadeInUp">
+        <span class="hero-badge"><i class="fas fa-chart-line"></i> Live Overview</span>
+        <h1>Impact <span class="gradient-text">Dashboard</span></h1>
+        <p>Real-time statistics and activity across the FoodShare network.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Dashboard</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section class="dashboard-section">
+    <div class="container">
+
+      <!-- Stat Cards -->
+      <div class="dash-stats-grid" data-animate="fadeInUp">
+        <div class="dash-stat-card card-green">
+          <div class="dash-stat-icon">
+            <i class="fas fa-hand-holding-heart"></i>
+          </div>
+          <div class="dash-stat-info">
+            <span class="dash-stat-num" data-target="1248">0</span>
+            <span class="dash-stat-label">Total Donations</span>
+          </div>
+          <div class="dash-stat-trend up">
+            <i class="fas fa-arrow-up"></i> 12% this week
+          </div>
+        </div>
+
+        <div class="dash-stat-card card-blue">
+          <div class="dash-stat-icon">
+            <i class="fas fa-clipboard-list"></i>
+          </div>
+          <div class="dash-stat-info">
+            <span class="dash-stat-num" data-target="874">0</span>
+            <span class="dash-stat-label">Total Requests</span>
+          </div>
+          <div class="dash-stat-trend up">
+            <i class="fas fa-arrow-up"></i> 8% this week
+          </div>
+        </div>
+
+        <div class="dash-stat-card card-orange">
+          <div class="dash-stat-icon">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <div class="dash-stat-info">
+            <span class="dash-stat-num" data-target="12400">0</span>
+            <span class="dash-stat-label">Meals Served</span>
+          </div>
+          <div class="dash-stat-trend up">
+            <i class="fas fa-arrow-up"></i> 22% this month
+          </div>
+        </div>
+
+        <div class="dash-stat-card card-purple">
+          <div class="dash-stat-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="dash-stat-info">
+            <span class="dash-stat-num" data-target="3240">0</span>
+            <span class="dash-stat-label">Active Volunteers</span>
+          </div>
+          <div class="dash-stat-trend up">
+            <i class="fas fa-arrow-up"></i> 5% this week
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="dash-charts-row" data-animate="fadeInUp">
+        <div class="dash-chart-card glass-card">
+          <div class="chart-header">
+            <h3><i class="fas fa-chart-bar"></i> Weekly Donations vs Requests</h3>
+            <span class="chart-badge">Last 7 Days</span>
+          </div>
+          <div class="bar-chart" id="barChart">
+            <!-- JS generated -->
+          </div>
+          <div class="chart-legend">
+            <span class="legend-item donations"><span></span> Donations</span>
+            <span class="legend-item requests"><span></span> Requests</span>
+          </div>
+        </div>
+
+        <div class="dash-chart-card glass-card">
+          <div class="chart-header">
+            <h3><i class="fas fa-chart-pie"></i> Food Type Distribution</h3>
+            <span class="chart-badge">All Time</span>
+          </div>
+          <div class="donut-chart-wrapper">
+            <div class="donut-chart">
+              <div class="donut-hole">
+                <strong>68%</strong>
+                <span>Veg</span>
+              </div>
+            </div>
+            <div class="donut-legend">
+              <div class="donut-legend-item">
+                <span class="dot dot-green"></span>
+                <div>
+                  <strong>68%</strong>
+                  <span>Vegetarian</span>
+                </div>
+              </div>
+              <div class="donut-legend-item">
+                <span class="dot dot-orange"></span>
+                <div>
+                  <strong>32%</strong>
+                  <span>Non-Vegetarian</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Activity Table -->
+      <div class="dash-table-card glass-card" data-animate="fadeInUp">
+        <div class="table-header">
+          <h3><i class="fas fa-history"></i> Recent Activities</h3>
+          <div class="table-filters">
+            <select id="tableFilter">
+              <option value="all">All Activities</option>
+              <option value="donation">Donations Only</option>
+              <option value="request">Requests Only</option>
+              <option value="delivered">Delivered Only</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="activity-table" id="activityTable">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Food Item</th>
+                <th>Location</th>
+                <th>Date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="activityTableBody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+        <div class="table-pagination">
+          <button class="btn btn-sm" id="prevPage" disabled>
+            <i class="fas fa-chevron-left"></i> Prev
+          </button>
+          <span id="pageInfo">Page 1 of 3</span>
+          <button class="btn btn-sm" id="nextPage">
+            Next <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Top Donors -->
+      <div class="dash-top-donors glass-card" data-animate="fadeInUp">
+        <div class="chart-header">
+          <h3><i class="fas fa-trophy"></i> Top Donors This Month</h3>
+        </div>
+        <div class="donors-list" id="topDonorsList">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fas fa-seedling"></i> FoodShare</a>
+          <p>Connecting surplus food with people in need.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate Food</a></li>
+            <li><a href="request.html">Request Food</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@foodshare.org</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodShare. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444;"></i> for humanity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

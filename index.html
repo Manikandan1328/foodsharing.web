@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Food Sharing System</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-seedling"></i>
+        <span>FoodShare</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content" data-animate="fadeInUp">
+      <span class="hero-badge"><i class="fas fa-heart"></i> Join the Movement</span>
+      <h1>Share Food, <span class="gradient-text">Save Lives</span></h1>
+      <p>Connect surplus food with people in need. Together we can fight hunger and reduce food waste in our communities — one meal at a time.</p>
+      <div class="hero-buttons">
+        <a href="donate.html" class="btn btn-primary">
+          <i class="fas fa-hand-holding-heart"></i> Donate Now
+        </a>
+        <a href="request.html" class="btn btn-outline">
+          <i class="fas fa-utensils"></i> Request Food
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="12400">0</span>
+          <span class="stat-label">Meals Shared</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="3200">0</span>
+          <span class="stat-label">Donors</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="580">0</span>
+          <span class="stat-label">Communities</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image" data-animate="fadeInRight">
+      <div class="hero-img-wrapper">
+        <div class="floating-card card-1">
+          <i class="fas fa-check-circle"></i> Food Donated!
+        </div>
+        <div class="floating-card card-2">
+          <i class="fas fa-map-marker-alt"></i> Pickup Ready
+        </div>
+        <div class="hero-illustration">
+          <div class="illus-circle illus-c1"></div>
+          <div class="illus-circle illus-c2"></div>
+          <div class="illus-icon-grid">
+            <div class="illus-item"><i class="fas fa-apple-alt"></i></div>
+            <div class="illus-item"><i class="fas fa-bread-slice"></i></div>
+            <div class="illus-item"><i class="fas fa-carrot"></i></div>
+            <div class="illus-item"><i class="fas fa-seedling"></i></div>
+            <div class="illus-item main-illus"><i class="fas fa-hand-holding-heart"></i></div>
+            <div class="illus-item"><i class="fas fa-drumstick-bite"></i></div>
+            <div class="illus-item"><i class="fas fa-pizza-slice"></i></div>
+            <div class="illus-item"><i class="fas fa-fish"></i></div>
+            <div class="illus-item"><i class="fas fa-cookie"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header" data-animate="fadeInUp">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>Making a Difference <span class="gradient-text">Together</span></h2>
+        <p>Our platform bridges the gap between food surplus and food insecurity with simple, effective tools.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-animate="fadeInUp" data-delay="0">
+          <div class="feature-icon" style="--icon-color: #22c55e;">
+            <i class="fas fa-recycle"></i>
+          </div>
+          <h3>Reduce Food Waste</h3>
+          <p>Redirect surplus food from restaurants, events, and homes to those who need it most. Every meal saved matters.</p>
+          <a href="donate.html" class="feature-link">Start Donating <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="feature-card" data-animate="fadeInUp" data-delay="100">
+          <div class="feature-icon" style="--icon-color: #f59e0b;">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <h3>Help Needy People</h3>
+          <p>Ensure no one goes to bed hungry. Connect families and individuals in need with nutritious food in their area.</p>
+          <a href="request.html" class="feature-link">Request Food <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="feature-card" data-animate="fadeInUp" data-delay="200">
+          <div class="feature-icon" style="--icon-color: #3b82f6;">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>Real-time Requests</h3>
+          <p>Instant notifications and live updates ensure food reaches recipients while it's still fresh and safe to consume.</p>
+          <a href="dashboard.html" class="feature-link">View Dashboard <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="feature-card" data-animate="fadeInUp" data-delay="300">
+          <div class="feature-icon" style="--icon-color: #ec4899;">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Safe &amp; Verified</h3>
+          <p>All donors and recipients are verified. Food safety guidelines are strictly followed for every donation.</p>
+          <a href="about.html" class="feature-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header" data-animate="fadeInUp">
+        <span class="section-tag">Process</span>
+        <h2>How It <span class="gradient-text">Works</span></h2>
+        <p>Four simple steps to share food and make an impact in your community.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" data-animate="fadeInUp" data-delay="0">
+          <div class="step-number">01</div>
+          <i class="fas fa-user-plus step-icon"></i>
+          <h3>Register</h3>
+          <p>Sign up as a donor or recipient in under a minute.</p>
+        </div>
+        <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="step-card" data-animate="fadeInUp" data-delay="100">
+          <div class="step-number">02</div>
+          <i class="fas fa-clipboard-list step-icon"></i>
+          <h3>List or Request</h3>
+          <p>Post available food or browse what's available nearby.</p>
+        </div>
+        <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="step-card" data-animate="fadeInUp" data-delay="200">
+          <div class="step-number">03</div>
+          <i class="fas fa-handshake step-icon"></i>
+          <h3>Connect</h3>
+          <p>Match donors with recipients based on location and need.</p>
+        </div>
+        <div class="step-arrow"><i class="fas fa-chevron-right"></i></div>
+        <div class="step-card" data-animate="fadeInUp" data-delay="300">
+          <div class="step-number">04</div>
+          <i class="fas fa-smile step-icon"></i>
+          <h3>Impact</h3>
+          <p>Food gets delivered and lives are changed for the better.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner" data-animate="fadeInUp">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Make a Difference?</h2>
+        <p>Join thousands of donors and volunteers already changing lives.</p>
+        <div class="cta-buttons">
+          <a href="donate.html" class="btn btn-white">
+            <i class="fas fa-hand-holding-heart"></i> Donate Food
+          </a>
+          <a href="contact.html" class="btn btn-outline-white">
+            <i class="fas fa-envelope"></i> Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <i class="fas fa-seedling"></i> FoodShare
+          </a>
+          <p>Connecting surplus food with people in need. Building a hunger-free community together.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate Food</a></li>
+            <li><a href="request.html">Request Food</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City, Country</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@foodshare.org</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodShare. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444;"></i> for humanity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

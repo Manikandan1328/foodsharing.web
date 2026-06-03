@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | FoodShare</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-seedling"></i>
+        <span>FoodShare</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container">
+      <div class="page-header-content" data-animate="fadeInUp">
+        <span class="hero-badge"><i class="fas fa-info-circle"></i> Our Story</span>
+        <h1>About <span class="gradient-text">FoodShare</span></h1>
+        <p>Learn about our mission to end hunger by connecting communities through food sharing.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>About</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Description -->
+  <section class="about-intro">
+    <div class="container">
+      <div class="about-intro-grid" data-animate="fadeInUp">
+        <div class="about-text">
+          <span class="section-tag">Who We Are</span>
+          <h2>A Community-Driven <span class="gradient-text">Food Network</span></h2>
+          <p>FoodShare was founded in 2020 with a simple idea: connect people who have surplus food with people who need it. What started as a small community project has grown into a nationwide network serving thousands of families every day.</p>
+          <p>We believe that no food should go to waste when someone nearby is hungry. Using technology and community spirit, we've built a platform that makes food sharing easy, safe, and impactful.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-map-marked-alt"></i>
+              <div>
+                <strong>50+ Cities</strong>
+                <span>Nationwide coverage</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-calendar-alt"></i>
+              <div>
+                <strong>Since 2020</strong>
+                <span>6 years of impact</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-award"></i>
+              <div>
+                <strong>Award Winning</strong>
+                <span>Best Social Impact 2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-img-grid">
+            <div class="about-img-item item-large">
+              <div class="about-img-placeholder p1">
+                <i class="fas fa-hands-helping"></i>
+                <span>Community Drives</span>
+              </div>
+            </div>
+            <div class="about-img-item item-small top">
+              <div class="about-img-placeholder p2">
+                <i class="fas fa-box-open"></i>
+                <span>Food Packing</span>
+              </div>
+            </div>
+            <div class="about-img-item item-small bottom">
+              <div class="about-img-placeholder p3">
+                <i class="fas fa-truck"></i>
+                <span>Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="mission-vision">
+    <div class="container">
+      <div class="mv-grid">
+        <div class="mv-card mission" data-animate="fadeInLeft">
+          <div class="mv-icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3>Our Mission</h3>
+          <p>To create a world where every person has access to nutritious food by building the most efficient and trusted food sharing platform — connecting surplus with need, one meal at a time.</p>
+          <ul class="mv-list">
+            <li><i class="fas fa-check"></i> Zero food waste in communities</li>
+            <li><i class="fas fa-check"></i> Free food for every family in need</li>
+            <li><i class="fas fa-check"></i> Real-time matching technology</li>
+          </ul>
+        </div>
+        <div class="mv-card vision" data-animate="fadeInRight">
+          <div class="mv-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3>Our Vision</h3>
+          <p>We envision a hunger-free society where communities thrive together, food waste is eliminated, and technology empowers every person to contribute to solving global food insecurity.</p>
+          <ul class="mv-list">
+            <li><i class="fas fa-check"></i> Global expansion by 2030</li>
+            <li><i class="fas fa-check"></i> AI-powered food matching</li>
+            <li><i class="fas fa-check"></i> 1 million meals monthly</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="values-section">
+    <div class="container">
+      <div class="section-header" data-animate="fadeInUp">
+        <span class="section-tag">Core Values</span>
+        <h2>What We <span class="gradient-text">Stand For</span></h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card" data-animate="fadeInUp" data-delay="0">
+          <i class="fas fa-heart"></i>
+          <h4>Compassion</h4>
+          <p>We care deeply about every person and act with empathy in all we do.</p>
+        </div>
+        <div class="value-card" data-animate="fadeInUp" data-delay="100">
+          <i class="fas fa-handshake"></i>
+          <h4>Community</h4>
+          <p>We believe in the power of people coming together to solve shared problems.</p>
+        </div>
+        <div class="value-card" data-animate="fadeInUp" data-delay="200">
+          <i class="fas fa-shield-alt"></i>
+          <h4>Trust</h4>
+          <p>Transparency and accountability guide every decision we make.</p>
+        </div>
+        <div class="value-card" data-animate="fadeInUp" data-delay="300">
+          <i class="fas fa-leaf"></i>
+          <h4>Sustainability</h4>
+          <p>We're committed to protecting our planet by reducing food waste.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team-section">
+    <div class="container">
+      <div class="section-header" data-animate="fadeInUp">
+        <span class="section-tag">The People Behind FoodShare</span>
+        <h2>Meet Our <span class="gradient-text">Team</span></h2>
+        <p>Passionate individuals dedicated to eliminating hunger one meal at a time.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card" data-animate="fadeInUp" data-delay="0">
+          <div class="team-avatar" style="--avatar-color: #22c55e;">
+            <span>AK</span>
+          </div>
+          <h4>Aisha Khan</h4>
+          <span class="team-role">Founder &amp; CEO</span>
+          <p>Serial social entrepreneur with 10+ years in community development and food security.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="team-card" data-animate="fadeInUp" data-delay="100">
+          <div class="team-avatar" style="--avatar-color: #3b82f6;">
+            <span>RM</span>
+          </div>
+          <h4>Rahul Mehta</h4>
+          <span class="team-role">CTO &amp; Lead Developer</span>
+          <p>Full-stack engineer passionate about using technology to solve social challenges.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="team-card" data-animate="fadeInUp" data-delay="200">
+          <div class="team-avatar" style="--avatar-color: #f59e0b;">
+            <span>SL</span>
+          </div>
+          <h4>Sofia Lopez</h4>
+          <span class="team-role">Head of Operations</span>
+          <p>Logistics expert who ensures food reaches those in need efficiently and safely.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="team-card" data-animate="fadeInUp" data-delay="300">
+          <div class="team-avatar" style="--avatar-color: #ec4899;">
+            <span>JP</span>
+          </div>
+          <h4>James Park</h4>
+          <span class="team-role">Community Manager</span>
+          <p>Builds relationships with donors, NGOs, and volunteers across all regions.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section class="partners-section">
+    <div class="container">
+      <div class="section-header" data-animate="fadeInUp">
+        <span class="section-tag">Partners</span>
+        <h2>Organizations That <span class="gradient-text">Support Us</span></h2>
+      </div>
+      <div class="partners-grid" data-animate="fadeInUp">
+        <div class="partner-logo"><i class="fas fa-building"></i><span>FoodBank Global</span></div>
+        <div class="partner-logo"><i class="fas fa-hospital"></i><span>HealthFirst NGO</span></div>
+        <div class="partner-logo"><i class="fas fa-graduation-cap"></i><span>EduFeed</span></div>
+        <div class="partner-logo"><i class="fas fa-city"></i><span>CityGov Alliance</span></div>
+        <div class="partner-logo"><i class="fas fa-leaf"></i><span>GreenEarth</span></div>
+        <div class="partner-logo"><i class="fas fa-hands-helping"></i><span>HelpFirst</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fas fa-seedling"></i> FoodShare</a>
+          <p>Connecting surplus food with people in need.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate Food</a></li>
+            <li><a href="request.html">Request Food</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@foodshare.org</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodShare. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444;"></i> for humanity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

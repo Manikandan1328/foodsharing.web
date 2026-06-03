@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate Food | FoodShare</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Loading Overlay -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-seedling"></i>
+        <span>FoodShare</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html" class="active">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" title="Toggle Dark Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container">
+      <div class="page-header-content" data-animate="fadeInUp">
+        <span class="hero-badge"><i class="fas fa-hand-holding-heart"></i> Make a Difference</span>
+        <h1>Donate <span class="gradient-text">Food</span></h1>
+        <p>Share your surplus food and help feed someone in need today.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Donate</span>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate Section -->
+  <section class="form-section">
+    <div class="container">
+      <div class="form-layout">
+
+        <!-- Form -->
+        <div class="form-card glass-card" data-animate="fadeInLeft">
+          <div class="form-card-header">
+            <i class="fas fa-utensils"></i>
+            <h2>Food Donation Form</h2>
+            <p>Fill in the details below and we'll coordinate the pickup.</p>
+          </div>
+
+          <form id="donateForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="donorName">
+                  <i class="fas fa-user"></i> Full Name <span class="required">*</span>
+                </label>
+                <input type="text" id="donorName" name="donorName" placeholder="Enter your full name" />
+                <span class="error-msg" id="donorNameErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="donorPhone">
+                  <i class="fas fa-phone"></i> Phone Number <span class="required">*</span>
+                </label>
+                <input type="tel" id="donorPhone" name="donorPhone" placeholder="+1 (555) 000-0000" />
+                <span class="error-msg" id="donorPhoneErr"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="donorLocation">
+                <i class="fas fa-map-marker-alt"></i> Pickup Location <span class="required">*</span>
+              </label>
+              <input type="text" id="donorLocation" name="donorLocation" placeholder="Enter full address for pickup" />
+              <span class="error-msg" id="donorLocationErr"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label><i class="fas fa-leaf"></i> Food Type <span class="required">*</span></label>
+                <div class="radio-group">
+                  <label class="radio-option">
+                    <input type="radio" name="foodType" value="Veg" />
+                    <span class="radio-custom veg"></span>
+                    <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="foodType" value="Non-Veg" />
+                    <span class="radio-custom non-veg"></span>
+                    <span><i class="fas fa-drumstick-bite"></i> Non-Vegetarian</span>
+                  </label>
+                </div>
+                <span class="error-msg" id="foodTypeErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="quantity">
+                  <i class="fas fa-weight-hanging"></i> Quantity / Servings <span class="required">*</span>
+                </label>
+                <input type="text" id="quantity" name="quantity" placeholder="e.g. 5 kg or 20 servings" />
+                <span class="error-msg" id="quantityErr"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="foodName">
+                  <i class="fas fa-hamburger"></i> Food Name / Description
+                </label>
+                <input type="text" id="foodName" name="foodName" placeholder="e.g. Rice, Biryani, Bread..." />
+              </div>
+              <div class="form-group">
+                <label for="pickupTime">
+                  <i class="fas fa-clock"></i> Preferred Pickup Time <span class="required">*</span>
+                </label>
+                <input type="datetime-local" id="pickupTime" name="pickupTime" />
+                <span class="error-msg" id="pickupTimeErr"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="donorNotes">
+                <i class="fas fa-sticky-note"></i> Additional Notes
+              </label>
+              <textarea id="donorNotes" name="donorNotes" rows="3" placeholder="Any special instructions, allergies, or packaging details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Submit Donation
+            </button>
+          </form>
+        </div>
+
+        <!-- Sidebar Info -->
+        <div class="form-sidebar" data-animate="fadeInRight">
+          <div class="sidebar-card glass-card">
+            <h3><i class="fas fa-info-circle"></i> Why Donate?</h3>
+            <ul class="info-list">
+              <li><i class="fas fa-check-circle"></i> Prevent food from going to waste</li>
+              <li><i class="fas fa-check-circle"></i> Feed hungry families nearby</li>
+              <li><i class="fas fa-check-circle"></i> Reduce environmental impact</li>
+              <li><i class="fas fa-check-circle"></i> Get a tax benefit receipt</li>
+              <li><i class="fas fa-check-circle"></i> 100% free, no charges</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card glass-card">
+            <h3><i class="fas fa-box-open"></i> What We Accept</h3>
+            <div class="accept-tags">
+              <span class="tag tag-green"><i class="fas fa-apple-alt"></i> Fruits</span>
+              <span class="tag tag-green"><i class="fas fa-carrot"></i> Vegetables</span>
+              <span class="tag tag-orange"><i class="fas fa-bread-slice"></i> Bakery</span>
+              <span class="tag tag-orange"><i class="fas fa-cookie"></i> Snacks</span>
+              <span class="tag tag-red"><i class="fas fa-drumstick-bite"></i> Cooked Meat</span>
+              <span class="tag tag-blue"><i class="fas fa-box"></i> Packaged Food</span>
+              <span class="tag tag-blue"><i class="fas fa-seedling"></i> Grains</span>
+              <span class="tag tag-purple"><i class="fas fa-pizza-slice"></i> Meals</span>
+            </div>
+          </div>
+
+          <div class="sidebar-card stats-mini glass-card">
+            <div class="mini-stat">
+              <i class="fas fa-hand-holding-heart"></i>
+              <div>
+                <strong>12,400+</strong>
+                <span>Meals Donated</span>
+              </div>
+            </div>
+            <div class="mini-stat">
+              <i class="fas fa-users"></i>
+              <div>
+                <strong>3,200+</strong>
+                <span>Active Donors</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fas fa-seedling"></i> FoodShare</a>
+          <p>Connecting surplus food with people in need.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="donate.html">Donate Food</a></li>
+            <li><a href="request.html">Request Food</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City</p>
+          <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@foodshare.org</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodShare. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444;"></i> for humanity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
